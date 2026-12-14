@@ -1,4 +1,4 @@
-# Minimum Vertex Cover: Fast Exact Graph Kernel
+# minimum-vertex-cover-20261214
 
 Exact minimum vertex cover for batches of up to 64 graphs of up to 40
 vertices, written for the make.fun bounty
